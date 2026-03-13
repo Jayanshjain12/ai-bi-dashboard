@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Database and Datasets
+*.db
+dataset/
+sales.db
+
+# Plotly and Dash config
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db
